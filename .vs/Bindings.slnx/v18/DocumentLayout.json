@@ -3,12 +3,87 @@
   "WorkspaceRootPath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DCF16CEC-0921-47E2-BC99-916C0F8A3AB4}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{DCF16CEC-0921-47E2-BC99-916C0F8A3AB4}|Bindings\\Bindings.csproj|solutionrelative:bindings\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\twowaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\twowaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DCF16CEC-0921-47E2-BC99-916C0F8A3AB4}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DCF16CEC-0921-47E2-BC99-916C0F8A3AB4}|Bindings\\Bindings.csproj|solutionrelative:bindings\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\triggersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\triggersview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\onewaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\onewaybindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\onetimebindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\onetimebindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\defaultbindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\defaultbindingview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\resources\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\resources\\theme.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\l1roi\\AppData\\Local\\Temp\\.vsdbgsrc\\3814d3c3777c4e4ed3233b0e342dec3450b58aaac1d516143371cc7820f03244\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\twowaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\triggersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\onewaybindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\onetimebindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\defaultbindingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\viewmodel\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\viewmodel\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\onetimebindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\onetimebindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\twowaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\twowaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\triggersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\triggersview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\onewaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\onewaybindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\view\\defaultbindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\view\\defaultbindingview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|c:\\users\\l1roi\\source\\repos\\bindings\\bindings\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B45F60-0708-5D76-5D92-BD6E9D076E8F}|Bindings\\Bindings.csproj|solutionrelative:bindings\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\RelayCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Bindings\\ViewModel\\RelayCommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,7 +93,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 25,
+          "SelectedChildIndex": 31,
           "Children": [
             {
               "$type": "Bookmark",
@@ -122,19 +197,243 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
+              "Title": "Theme.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Resources\\Theme.xaml",
+              "RelativeDocumentMoniker": "Bindings\\Resources\\Theme.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Resources\\Theme.xaml",
+              "RelativeToolTip": "Bindings\\Resources\\Theme.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T19:27:02.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\MainWindow.xaml",
               "RelativeDocumentMoniker": "Bindings\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\MainWindow.xaml",
               "RelativeToolTip": "Bindings\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-02-06T18:02:01.998Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T18:02:01.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DefaultBindingView.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\DefaultBindingView.xaml",
+              "RelativeDocumentMoniker": "Bindings\\View\\DefaultBindingView.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\DefaultBindingView.xaml",
+              "RelativeToolTip": "Bindings\\View\\DefaultBindingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T18:18:22.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OneTimeBindingView.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneTimeBindingView.xaml",
+              "RelativeDocumentMoniker": "Bindings\\View\\OneTimeBindingView.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneTimeBindingView.xaml",
+              "RelativeToolTip": "Bindings\\View\\OneTimeBindingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T18:50:11.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OneWayBindingView.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneWayBindingView.xaml",
+              "RelativeDocumentMoniker": "Bindings\\View\\OneWayBindingView.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneWayBindingView.xaml",
+              "RelativeToolTip": "Bindings\\View\\OneWayBindingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T18:44:25.186Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "TriggersView.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TriggersView.xaml",
+              "RelativeDocumentMoniker": "Bindings\\View\\TriggersView.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TriggersView.xaml",
+              "RelativeToolTip": "Bindings\\View\\TriggersView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T19:16:36.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TwoWayBindingView.xaml",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TwoWayBindingView.xaml",
+              "RelativeDocumentMoniker": "Bindings\\View\\TwoWayBindingView.xaml",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TwoWayBindingView.xaml",
+              "RelativeToolTip": "Bindings\\View\\TwoWayBindingView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T18:35:32.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\AppData\\Local\\Temp\\.vsdbgsrc\\3814d3c3777c4e4ed3233b0e342dec3450b58aaac1d516143371cc7820f03244\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3814d3c3777c4e4ed3233b0e342dec3450b58aaac1d516143371cc7820f03244\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\l1roi\\AppData\\Local\\Temp\\.vsdbgsrc\\3814d3c3777c4e4ed3233b0e342dec3450b58aaac1d516143371cc7820f03244\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\3814d3c3777c4e4ed3233b0e342dec3450b58aaac1d516143371cc7820f03244\\XamlReader.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAANoBAAAAAAAAAAAmwPEBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T19:22:57.083Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TriggersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\TriggersViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\TriggersViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\TriggersViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\TriggersViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:25:21.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\RelayCommand.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:25:21.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OneWayBindingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\OneWayBindingViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\OneWayBindingViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\OneWayBindingViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\OneWayBindingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:25:19.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OneTimeBindingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\OneTimeBindingViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\OneTimeBindingViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\OneTimeBindingViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\OneTimeBindingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:25:18.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DefaultBindingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\DefaultBindingViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\DefaultBindingViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\DefaultBindingViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\DefaultBindingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:19:31.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\BaseViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:23:18.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TwoWayBindingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\TwoWayBindingViewModel.cs",
+              "RelativeDocumentMoniker": "Bindings\\ViewModel\\TwoWayBindingViewModel.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\ViewModel\\TwoWayBindingViewModel.cs",
+              "RelativeToolTip": "Bindings\\ViewModel\\TwoWayBindingViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:25:22.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TwoWayBindingView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TwoWayBindingView.xaml.cs",
+              "RelativeDocumentMoniker": "Bindings\\View\\TwoWayBindingView.xaml.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TwoWayBindingView.xaml.cs",
+              "RelativeToolTip": "Bindings\\View\\TwoWayBindingView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:18:56.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TriggersView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TriggersView.xaml.cs",
+              "RelativeDocumentMoniker": "Bindings\\View\\TriggersView.xaml.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\TriggersView.xaml.cs",
+              "RelativeToolTip": "Bindings\\View\\TriggersView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:18:54.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OneWayBindingView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneWayBindingView.xaml.cs",
+              "RelativeDocumentMoniker": "Bindings\\View\\OneWayBindingView.xaml.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneWayBindingView.xaml.cs",
+              "RelativeToolTip": "Bindings\\View\\OneWayBindingView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:18:53.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OneTimeBindingView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneTimeBindingView.xaml.cs",
+              "RelativeDocumentMoniker": "Bindings\\View\\OneTimeBindingView.xaml.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\OneTimeBindingView.xaml.cs",
+              "RelativeToolTip": "Bindings\\View\\OneTimeBindingView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:18:50.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DefaultBindingView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\DefaultBindingView.xaml.cs",
+              "RelativeDocumentMoniker": "Bindings\\View\\DefaultBindingView.xaml.cs",
+              "ToolTip": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\View\\DefaultBindingView.xaml.cs",
+              "RelativeToolTip": "Bindings\\View\\DefaultBindingView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:18:48.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "Bindings\\MainWindow.xaml.cs",
@@ -142,8 +441,7 @@
               "RelativeToolTip": "Bindings\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-06T18:02:00.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-06T18:02:00.489Z"
             }
           ]
         }

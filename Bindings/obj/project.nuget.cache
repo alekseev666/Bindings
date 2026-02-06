@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "9TkYw00Xq2E=",
+  "dgSpecHash": "mALQ3arj5Z8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\Bindings.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\l1roi\\.nuget\\packages\\communitytoolkit.mvvm\\8.4.0\\communitytoolkit.mvvm.8.4.0.nupkg.sha512"
+  ],
   "logs": []
 }

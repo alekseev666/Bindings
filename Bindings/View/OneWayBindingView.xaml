@@ -1,0 +1,31 @@
+<UserControl x:Class="Bindings.View.OneWayBindingView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <StackPanel Margin="10">
+        <TextBlock Text="Односторонняя привязка" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+        <GroupBox Header="Привязка к ViewModel">
+            <StackPanel Margin="5">
+                <TextBlock Text="TextBox(TwoWay):"/>
+                <TextBox Text="{Binding OneWayText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" Margin="0,5" Cursor="Hand"/>
+
+                <TextBlock Text="TextBox(OneWay):"/>
+                <TextBox Text="{Binding OneWayText, Mode=OneWay, UpdateSourceTrigger=PropertyChanged}" Margin="0,5" Cursor="Hand"/>
+
+            </StackPanel>
+        </GroupBox>
+
+        <GroupBox Header="Привязка к элементу">
+            <StackPanel Margin="5">
+                <TextBlock Text="TextBlox:"/>
+                <TextBox x:Name="txtSourceOneWay" Text="Исходны текст" Margin="0,5" Cursor="Hand" />
+                <TextBlock Text="TextBlox(OneWay):"/>
+                <TextBox Text="{Binding ElementName=txtSourceOneWay, Path=Text, Mode=OneWay}" Margin="0,5" Cursor="Hand"/>
+            </StackPanel>
+        </GroupBox>
+    </StackPanel>
+</UserControl>
