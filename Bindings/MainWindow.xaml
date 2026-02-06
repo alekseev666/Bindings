@@ -1,12 +1,55 @@
-﻿<Window x:Class="Bindings.MainWindow"
+<Window x:Class="Bindings.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Bindings"
+        xmlns:views="clr-namespace:Bindings.View"
+        xmlns:vm="clr-namespace:Bindings.ViewModel"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="WPF Bindings" Height="600" Width="900"
+        Background="{DynamicResource WindowBackgroundBrush}">
     <Grid>
-
+        <TabControl>
+            <TabItem Header="Привязка по умолчанию">
+                <views:DefaultBindingView>
+                    <views:DefaultBindingView.DataContext>
+                        <vm:DefaultBindingViewModel />
+                    </views:DefaultBindingView.DataContext>
+                </views:DefaultBindingView>
+            </TabItem>
+            
+            <TabItem Header="Двухсторонняя привязка">
+                <views:TwoWayBindingView>
+                    <views:TwoWayBindingView.DataContext>
+                        <vm:TwoWayBindingViewModel />
+                    </views:TwoWayBindingView.DataContext>
+                </views:TwoWayBindingView>
+            </TabItem>
+            
+            <TabItem Header="Одноразовая привязка">
+                <views:OneTimeBindingView>
+                    <views:OneTimeBindingView.DataContext>
+                        <vm:OneTimeBindingViewModel />
+                    </views:OneTimeBindingView.DataContext>
+                </views:OneTimeBindingView>
+            </TabItem>
+            
+            <TabItem Header="Односторонние привязки">
+                <views:OneWayBindingView>
+                    <views:OneWayBindingView.DataContext>
+                        <vm:OneWayBindingViewModel />
+                    </views:OneWayBindingView.DataContext>
+                </views:OneWayBindingView>
+            </TabItem>
+            
+            <TabItem Header="Триггеры">
+                <views:TriggersView>
+                    <views:TriggersView.DataContext>
+                        <vm:TriggersViewModel />
+                    </views:TriggersView.DataContext>
+                </views:TriggersView>
+            </TabItem>
+        </TabControl>
     </Grid>
 </Window>
