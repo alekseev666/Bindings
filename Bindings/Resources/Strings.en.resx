@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Window_Title" xml:space="preserve">
+    <value>WPF Bindings</value>
+  </data>
+  <data name="Language_Label" xml:space="preserve">
+    <value>Language:</value>
+  </data>
+  <data name="Language_Russian" xml:space="preserve">
+    <value>Russian</value>
+  </data>
+  <data name="Language_English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Tab_DefaultBinding" xml:space="preserve">
+    <value>Default Binding</value>
+  </data>
+  <data name="Tab_TwoWayBinding" xml:space="preserve">
+    <value>Two-way Binding</value>
+  </data>
+  <data name="Tab_OneTimeBinding" xml:space="preserve">
+    <value>One-time Binding</value>
+  </data>
+  <data name="Tab_OneWayBinding" xml:space="preserve">
+    <value>One-way Binding</value>
+  </data>
+  <data name="Tab_Triggers" xml:space="preserve">
+    <value>Triggers</value>
+  </data>
+  <data name="DefaultBinding_Title" xml:space="preserve">
+    <value>Default Binding</value>
+  </data>
+  <data name="DefaultBinding_Group_ViewModel" xml:space="preserve">
+    <value>Binding to ViewModel</value>
+  </data>
+  <data name="DefaultBinding_Label_InputText" xml:space="preserve">
+    <value>Enter text (TextBox):</value>
+  </data>
+  <data name="DefaultBinding_Group_Element" xml:space="preserve">
+    <value>Binding to Element</value>
+  </data>
+  <data name="DefaultBinding_Label_Source" xml:space="preserve">
+    <value>Source (TextBox):</value>
+  </data>
+  <data name="DefaultBinding_Label_Target" xml:space="preserve">
+    <value>Target (TextBlock):</value>
+  </data>
+  <data name="DefaultBinding_DefaultText" xml:space="preserve">
+    <value>Picture</value>
+  </data>
+  <data name="DefaultBinding_ElementSourceValue" xml:space="preserve">
+    <value>Picture</value>
+  </data>
+  <data name="TwoWay_Title" xml:space="preserve">
+    <value>Two-way Binding</value>
+  </data>
+  <data name="TwoWay_Group_ViewModel" xml:space="preserve">
+    <value>Binding to ViewModel</value>
+  </data>
+  <data name="TwoWay_Label_EditAnyTextBox" xml:space="preserve">
+    <value>Edit any TextBox:</value>
+  </data>
+  <data name="TwoWay_Group_Element" xml:space="preserve">
+    <value>Binding to Element</value>
+  </data>
+  <data name="TwoWay_Label_TextBox1" xml:space="preserve">
+    <value>1. TextBox:</value>
+  </data>
+  <data name="TwoWay_Label_TextBox2" xml:space="preserve">
+    <value>2. TextBox:</value>
+  </data>
+  <data name="TwoWay_ElementSourceValue" xml:space="preserve">
+    <value>Moscow</value>
+  </data>
+  <data name="TwoWay_DefaultText" xml:space="preserve">
+    <value>Change me!</value>
+  </data>
+  <data name="OneTime_Title" xml:space="preserve">
+    <value>One-time Binding</value>
+  </data>
+  <data name="OneTime_Group_ViewModel" xml:space="preserve">
+    <value>Binding to ViewModel</value>
+  </data>
+  <data name="OneTime_Label_ValueOnLoad" xml:space="preserve">
+    <value>Value on load:</value>
+  </data>
+  <data name="OneTime_Button_UpdateViewModel" xml:space="preserve">
+    <value>Try to update ViewModel</value>
+  </data>
+  <data name="OneTime_Label_TryChangeViaTextBox" xml:space="preserve">
+    <value>Try to change via TextBox:</value>
+  </data>
+  <data name="OneTime_Group_Element" xml:space="preserve">
+    <value>Binding to Element</value>
+  </data>
+  <data name="OneTime_Label_Source" xml:space="preserve">
+    <value>Source (TextBox):</value>
+  </data>
+  <data name="OneTime_Label_Target" xml:space="preserve">
+    <value>Target (TextBlock):</value>
+  </data>
+  <data name="OneTime_ElementSourceValue" xml:space="preserve">
+    <value>This is the main text that should change</value>
+  </data>
+  <data name="OneTime_DefaultText" xml:space="preserve">
+    <value>One-time value</value>
+  </data>
+  <data name="OneTime_UpdatedText" xml:space="preserve">
+    <value>Updated</value>
+  </data>
+  <data name="OneTime_UpdateMessage" xml:space="preserve">
+    <value>ViewModel updated.</value>
+  </data>
+  <data name="OneTime_UpdateMessageTitle" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="OneWay_Title" xml:space="preserve">
+    <value>One-way Binding</value>
+  </data>
+  <data name="OneWay_Group_ViewModel" xml:space="preserve">
+    <value>Binding to ViewModel</value>
+  </data>
+  <data name="OneWay_Label_TextBox_TwoWay" xml:space="preserve">
+    <value>TextBox (TwoWay):</value>
+  </data>
+  <data name="OneWay_Label_TextBox_OneWay" xml:space="preserve">
+    <value>TextBox (OneWay):</value>
+  </data>
+  <data name="OneWay_Group_Element" xml:space="preserve">
+    <value>Binding to Element</value>
+  </data>
+  <data name="OneWay_Label_Element_TextBox" xml:space="preserve">
+    <value>TextBox:</value>
+  </data>
+  <data name="OneWay_Label_Element_TextBoxOneWay" xml:space="preserve">
+    <value>TextBox (OneWay):</value>
+  </data>
+  <data name="OneWay_ElementSourceValue" xml:space="preserve">
+    <value>Source text</value>
+  </data>
+  <data name="OneWay_DefaultText" xml:space="preserve">
+    <value>Only from ViewModel to View</value>
+  </data>
+  <data name="OneWay_UpdatedTextFormat" xml:space="preserve">
+    <value>Updated {0:HH:mm:ss}</value>
+  </data>
+  <data name="Triggers_Title" xml:space="preserve">
+    <value>Triggers</value>
+  </data>
+  <data name="Triggers_Group1_Header" xml:space="preserve">
+    <value>1. Trigger (Property Trigger)</value>
+  </data>
+  <data name="Triggers_Group1_Description" xml:space="preserve">
+    <value>Changes properties based on element properties (e.g., IsMouseOver).</value>
+  </data>
+  <data name="Triggers_Button_Default" xml:space="preserve">
+    <value>Hover over me</value>
+  </data>
+  <data name="Triggers_Button_Hover" xml:space="preserve">
+    <value>Mouse is over! (Property Trigger)</value>
+  </data>
+  <data name="Triggers_Group2_Header" xml:space="preserve">
+    <value>2. DataTrigger</value>
+  </data>
+  <data name="Triggers_Group2_Description" xml:space="preserve">
+    <value>Changes properties based on data (Binding).</value>
+  </data>
+  <data name="Triggers_Checkbox_Content" xml:space="preserve">
+    <value>Enable special mode</value>
+  </data>
+  <data name="Triggers_Text_Normal" xml:space="preserve">
+    <value>Normal text</value>
+  </data>
+  <data name="Triggers_DataTrigger_SpecialText" xml:space="preserve">
+    <value>SPECIAL MODE ON (Data Trigger)</value>
+  </data>
+  <data name="Triggers_Group3_Header" xml:space="preserve">
+    <value>3. EventTrigger</value>
+  </data>
+  <data name="Triggers_Group3_Description" xml:space="preserve">
+    <value>Starts actions (usually animation) when an event occurs.</value>
+  </data>
+  <data name="Triggers_Button_OpacityContent" xml:space="preserve">
+    <value>Button with Opacity animation</value>
+  </data>
+</root>

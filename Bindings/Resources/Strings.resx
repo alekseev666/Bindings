@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Window_Title" xml:space="preserve">
+    <value>Привязки WPF</value>
+  </data>
+  <data name="Language_Label" xml:space="preserve">
+    <value>Язык:</value>
+  </data>
+  <data name="Language_Russian" xml:space="preserve">
+    <value>Русский</value>
+  </data>
+  <data name="Language_English" xml:space="preserve">
+    <value>Английский</value>
+  </data>
+  <data name="Tab_DefaultBinding" xml:space="preserve">
+    <value>Привязка по умолчанию</value>
+  </data>
+  <data name="Tab_TwoWayBinding" xml:space="preserve">
+    <value>Двусторонняя привязка</value>
+  </data>
+  <data name="Tab_OneTimeBinding" xml:space="preserve">
+    <value>Одноразовая привязка</value>
+  </data>
+  <data name="Tab_OneWayBinding" xml:space="preserve">
+    <value>Односторонняя привязка</value>
+  </data>
+  <data name="Tab_Triggers" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="DefaultBinding_Title" xml:space="preserve">
+    <value>Привязка по умолчанию</value>
+  </data>
+  <data name="DefaultBinding_Group_ViewModel" xml:space="preserve">
+    <value>Привязка к ViewModel</value>
+  </data>
+  <data name="DefaultBinding_Label_InputText" xml:space="preserve">
+    <value>Введите текст (TextBox):</value>
+  </data>
+  <data name="DefaultBinding_Group_Element" xml:space="preserve">
+    <value>Привязка к элементу</value>
+  </data>
+  <data name="DefaultBinding_Label_Source" xml:space="preserve">
+    <value>Источник (TextBox):</value>
+  </data>
+  <data name="DefaultBinding_Label_Target" xml:space="preserve">
+    <value>Приемник (TextBlock):</value>
+  </data>
+  <data name="DefaultBinding_DefaultText" xml:space="preserve">
+    <value>Картина</value>
+  </data>
+  <data name="DefaultBinding_ElementSourceValue" xml:space="preserve">
+    <value>Картина</value>
+  </data>
+  <data name="TwoWay_Title" xml:space="preserve">
+    <value>Двусторонняя привязка</value>
+  </data>
+  <data name="TwoWay_Group_ViewModel" xml:space="preserve">
+    <value>Привязка к ViewModel</value>
+  </data>
+  <data name="TwoWay_Label_EditAnyTextBox" xml:space="preserve">
+    <value>Измените любой TextBox:</value>
+  </data>
+  <data name="TwoWay_Group_Element" xml:space="preserve">
+    <value>Привязка к элементу</value>
+  </data>
+  <data name="TwoWay_Label_TextBox1" xml:space="preserve">
+    <value>1. TextBox:</value>
+  </data>
+  <data name="TwoWay_Label_TextBox2" xml:space="preserve">
+    <value>2. TextBox:</value>
+  </data>
+  <data name="TwoWay_ElementSourceValue" xml:space="preserve">
+    <value>Москва</value>
+  </data>
+  <data name="TwoWay_DefaultText" xml:space="preserve">
+    <value>Измените меня!</value>
+  </data>
+  <data name="OneTime_Title" xml:space="preserve">
+    <value>Одноразовая привязка</value>
+  </data>
+  <data name="OneTime_Group_ViewModel" xml:space="preserve">
+    <value>Привязка к ViewModel</value>
+  </data>
+  <data name="OneTime_Label_ValueOnLoad" xml:space="preserve">
+    <value>Значение при загрузке:</value>
+  </data>
+  <data name="OneTime_Button_UpdateViewModel" xml:space="preserve">
+    <value>Попытаться обновить ViewModel</value>
+  </data>
+  <data name="OneTime_Label_TryChangeViaTextBox" xml:space="preserve">
+    <value>Попытка изменить через TextBox:</value>
+  </data>
+  <data name="OneTime_Group_Element" xml:space="preserve">
+    <value>Привязка к элементу</value>
+  </data>
+  <data name="OneTime_Label_Source" xml:space="preserve">
+    <value>Источник (TextBox):</value>
+  </data>
+  <data name="OneTime_Label_Target" xml:space="preserve">
+    <value>Приемник (TextBlock):</value>
+  </data>
+  <data name="OneTime_ElementSourceValue" xml:space="preserve">
+    <value>Это основной текст который должен меняться</value>
+  </data>
+  <data name="OneTime_DefaultText" xml:space="preserve">
+    <value>Одноразовое значение</value>
+  </data>
+  <data name="OneTime_UpdatedText" xml:space="preserve">
+    <value>Обновлено</value>
+  </data>
+  <data name="OneTime_UpdateMessage" xml:space="preserve">
+    <value>ViewModel обновлена.</value>
+  </data>
+  <data name="OneTime_UpdateMessageTitle" xml:space="preserve">
+    <value>Обновление</value>
+  </data>
+  <data name="OneWay_Title" xml:space="preserve">
+    <value>Односторонняя привязка</value>
+  </data>
+  <data name="OneWay_Group_ViewModel" xml:space="preserve">
+    <value>Привязка к ViewModel</value>
+  </data>
+  <data name="OneWay_Label_TextBox_TwoWay" xml:space="preserve">
+    <value>TextBox (TwoWay):</value>
+  </data>
+  <data name="OneWay_Label_TextBox_OneWay" xml:space="preserve">
+    <value>TextBox (OneWay):</value>
+  </data>
+  <data name="OneWay_Group_Element" xml:space="preserve">
+    <value>Привязка к элементу</value>
+  </data>
+  <data name="OneWay_Label_Element_TextBox" xml:space="preserve">
+    <value>TextBox:</value>
+  </data>
+  <data name="OneWay_Label_Element_TextBoxOneWay" xml:space="preserve">
+    <value>TextBox (OneWay):</value>
+  </data>
+  <data name="OneWay_ElementSourceValue" xml:space="preserve">
+    <value>Исходный текст</value>
+  </data>
+  <data name="OneWay_DefaultText" xml:space="preserve">
+    <value>Только из ViewModel в View</value>
+  </data>
+  <data name="OneWay_UpdatedTextFormat" xml:space="preserve">
+    <value>Обновлено {0:HH:mm:ss}</value>
+  </data>
+  <data name="Triggers_Title" xml:space="preserve">
+    <value>Триггеры</value>
+  </data>
+  <data name="Triggers_Group1_Header" xml:space="preserve">
+    <value>1. Trigger (Property Trigger)</value>
+  </data>
+  <data name="Triggers_Group1_Description" xml:space="preserve">
+    <value>Меняет свойства на основе свойств элемента (например, IsMouseOver).</value>
+  </data>
+  <data name="Triggers_Button_Default" xml:space="preserve">
+    <value>Наведи на меня</value>
+  </data>
+  <data name="Triggers_Button_Hover" xml:space="preserve">
+    <value>Мышь наведена! (Property Trigger)</value>
+  </data>
+  <data name="Triggers_Group2_Header" xml:space="preserve">
+    <value>2. DataTrigger</value>
+  </data>
+  <data name="Triggers_Group2_Description" xml:space="preserve">
+    <value>Меняет свойства на основе данных (Binding).</value>
+  </data>
+  <data name="Triggers_Checkbox_Content" xml:space="preserve">
+    <value>Включить особый режим</value>
+  </data>
+  <data name="Triggers_Text_Normal" xml:space="preserve">
+    <value>Обычный текст</value>
+  </data>
+  <data name="Triggers_DataTrigger_SpecialText" xml:space="preserve">
+    <value>ОСОБЫЙ РЕЖИМ ВКЛЮЧЕН (Data Trigger)</value>
+  </data>
+  <data name="Triggers_Group3_Header" xml:space="preserve">
+    <value>3. EventTrigger</value>
+  </data>
+  <data name="Triggers_Group3_Description" xml:space="preserve">
+    <value>Запускает действия (обычно анимацию) при возникновении события.</value>
+  </data>
+  <data name="Triggers_Button_OpacityContent" xml:space="preserve">
+    <value>Кнопка с анимацией Opacity</value>
+  </data>
+</root>

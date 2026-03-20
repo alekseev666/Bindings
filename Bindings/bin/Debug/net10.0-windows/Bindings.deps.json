@@ -12,6 +12,11 @@
         },
         "runtime": {
           "Bindings.dll": {}
+        },
+        "resources": {
+          "en/Bindings.resources.dll": {
+            "locale": "en"
+          }
         }
       },
       "CommunityToolkit.Mvvm/8.4.0": {

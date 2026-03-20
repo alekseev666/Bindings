@@ -34,3 +34,9 @@ c:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\App.baml
 c:\Users\l1roi\source\repos\Bindings\Bindings\bin\Debug\net10.0-windows\CommunityToolkit.Mvvm.dll
 c:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.csproj.AssemblyReference.cache
 c:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.csproj.Up2Date
+C:\Users\l1roi\source\repos\Bindings\Bindings\bin\Debug\net10.0-windows\en\Bindings.resources.dll
+C:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.Resources.Strings.resources
+C:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.Resources.Strings.en.resources
+C:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.csproj.GenerateResource.cache
+C:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\Bindings.sourcelink.json
+C:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\en\Bindings.resources.dll

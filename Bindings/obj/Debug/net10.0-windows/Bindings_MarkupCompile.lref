@@ -1,5 +1,8 @@
-﻿c:\Users\l1roi\source\repos\Bindings\Bindings\obj\Debug\net10.0-windows\GeneratedInternalTypeHelper.g.cs
-Fc:\Users\l1roi\source\repos\Bindings\Bindings\App.xaml;;
+﻿
+FC:\Users\l1roi\source\repos\Bindings\Bindings\App.xaml;;
 Fc:\Users\l1roi\source\repos\Bindings\Bindings\MainWindow.xaml;;
 Fc:\Users\l1roi\source\repos\Bindings\Bindings\View\DefaultBindingView.xaml;;
+FC:\Users\l1roi\source\repos\Bindings\Bindings\View\OneTimeBindingView.xaml;;
+FC:\Users\l1roi\source\repos\Bindings\Bindings\View\OneWayBindingView.xaml;;
+FC:\Users\l1roi\source\repos\Bindings\Bindings\View\TwoWayBindingView.xaml;;
 
