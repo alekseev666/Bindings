@@ -7,43 +7,58 @@
         xmlns:views="clr-namespace:Bindings.View"
         xmlns:vm="clr-namespace:Bindings.ViewModel"
         mc:Ignorable="d"
-        Title="WPF Bindings" Height="600" Width="900"
+        Title="{Tr 'Window_Title'}"
+        Height="600"
+        Width="900"
         Background="{DynamicResource WindowBackgroundBrush}">
     <Grid>
-        <TabControl>
-            <TabItem Header="Привязка по умолчанию">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="10" VerticalAlignment="Center">
+            <TextBlock Text="{Tr 'Language_Label'}" VerticalAlignment="Center" Margin="0,0,8,0"/>
+            <ComboBox x:Name="LanguageCombo" Width="160" SelectionChanged="OnLanguageChanged">
+                <ComboBoxItem Tag="ru" Content="{Tr 'Language_Russian'}"/>
+                <ComboBoxItem Tag="en" Content="{Tr 'Language_English'}"/>
+            </ComboBox>
+        </StackPanel>
+
+        <TabControl Grid.Row="1">
+            <TabItem Header="{Tr 'Tab_DefaultBinding'}">
                 <views:DefaultBindingView>
                     <views:DefaultBindingView.DataContext>
                         <vm:DefaultBindingViewModel />
                     </views:DefaultBindingView.DataContext>
                 </views:DefaultBindingView>
             </TabItem>
-            
-            <TabItem Header="Двухсторонняя привязка">
+
+            <TabItem Header="{Tr 'Tab_TwoWayBinding'}">
                 <views:TwoWayBindingView>
                     <views:TwoWayBindingView.DataContext>
                         <vm:TwoWayBindingViewModel />
                     </views:TwoWayBindingView.DataContext>
                 </views:TwoWayBindingView>
             </TabItem>
-            
-            <TabItem Header="Одноразовая привязка">
+
+            <TabItem Header="{Tr 'Tab_OneTimeBinding'}">
                 <views:OneTimeBindingView>
                     <views:OneTimeBindingView.DataContext>
                         <vm:OneTimeBindingViewModel />
                     </views:OneTimeBindingView.DataContext>
                 </views:OneTimeBindingView>
             </TabItem>
-            
-            <TabItem Header="Односторонние привязки">
+
+            <TabItem Header="{Tr 'Tab_OneWayBinding'}">
                 <views:OneWayBindingView>
                     <views:OneWayBindingView.DataContext>
                         <vm:OneWayBindingViewModel />
                     </views:OneWayBindingView.DataContext>
                 </views:OneWayBindingView>
             </TabItem>
-            
-            <TabItem Header="Триггеры">
+
+            <TabItem Header="{Tr 'Tab_Triggers'}">
                 <views:TriggersView>
                     <views:TriggersView.DataContext>
                         <vm:TriggersViewModel />

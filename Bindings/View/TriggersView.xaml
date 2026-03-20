@@ -1,17 +1,27 @@
 <UserControl x:Class="Bindings.View.TriggersView"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
-             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
-             mc:Ignorable="d" 
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:loc="clr-namespace:Bindings.Localization"
+             mc:Ignorable="d"
              d:DesignHeight="450" d:DesignWidth="800">
     <UserControl.Resources>
         <Style x:Key="PropertyTriggerButtonStyle" TargetType="Button">
             <Setter Property="Background" Value="LightGray"/>
+            <Setter Property="Tag" Value="Triggers_Button_Default"/>
+            <Setter Property="Content">
+                <Setter.Value>
+                    <MultiBinding Converter="{StaticResource TextIdMultiConverter}">
+                        <Binding RelativeSource="{RelativeSource Self}" Path="Tag"/>
+                        <Binding Source="{x:Static loc:LocalizationState.Instance}" Path="CurrentLanguage"/>
+                    </MultiBinding>
+                </Setter.Value>
+            </Setter>
             <Style.Triggers>
                 <Trigger Property="IsMouseOver" Value="True">
                     <Setter Property="Background" Value="LightGreen"/>
-                    <Setter Property="Content" Value="Мышь наведена! (Property Trigger)"/>
+                    <Setter Property="Tag" Value="Triggers_Button_Hover"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
@@ -19,38 +29,56 @@
         <Style x:Key="DataTriggerTextStyle" TargetType="TextBlock">
             <Setter Property="Foreground" Value="Black"/>
             <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Tag" Value="Triggers_Text_Normal"/>
+            <Setter Property="Text">
+                <Setter.Value>
+                    <MultiBinding Converter="{StaticResource TextIdMultiConverter}">
+                        <Binding RelativeSource="{RelativeSource Self}" Path="Tag"/>
+                        <Binding Source="{x:Static loc:LocalizationState.Instance}" Path="CurrentLanguage"/>
+                    </MultiBinding>
+                </Setter.Value>
+            </Setter>
             <Style.Triggers>
                 <DataTrigger Binding="{Binding IsSpecial}" Value="True">
                     <Setter Property="Foreground" Value="Red"/>
                     <Setter Property="FontWeight" Value="Bold"/>
-                    <Setter Property="Text" Value="ОСОБЫЙ РЕЖИМ ВКЛЮЧЕН (Data Trigger)"/>
+                    <Setter Property="Tag" Value="Triggers_DataTrigger_SpecialText"/>
                 </DataTrigger>
             </Style.Triggers>
         </Style>
     </UserControl.Resources>
-    
+
     <StackPanel Margin="10">
-        <TextBlock Text="Триггеры" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+        <TextBlock Text="{Tr 'Triggers_Title'}"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   Margin="0,0,0,10"/>
 
-        <GroupBox Header="1. Trigger (Property Trigger)">
+        <GroupBox Header="{Tr 'Triggers_Group1_Header'}">
             <StackPanel Margin="5">
-                <TextBlock Text="Меняет свойства на основе свойств элемента (например, IsMouseOver)."/>
-                <Button Style="{StaticResource PropertyTriggerButtonStyle}" Content="Наведи на меня" Height="30" Margin="0,5" Cursor="Hand"/>
+                <TextBlock Text="{Tr 'Triggers_Group1_Description'}"/>
+                <Button Style="{StaticResource PropertyTriggerButtonStyle}" Height="30" Margin="0,5" Cursor="Hand"/>
             </StackPanel>
         </GroupBox>
 
-        <GroupBox Header="2. DataTrigger">
+        <GroupBox Header="{Tr 'Triggers_Group2_Header'}">
             <StackPanel Margin="5">
-                <TextBlock Text="Меняет свойства на основе данных (Binding)."/>
-                <CheckBox IsChecked="{Binding IsSpecial}" Content="Включить особый режим" Margin="0,5" Cursor="Hand"/>
-                <TextBlock Text="Обычный текст" Style="{StaticResource DataTriggerTextStyle}" Margin="0,5"/>
+                <TextBlock Text="{Tr 'Triggers_Group2_Description'}"/>
+                <CheckBox IsChecked="{Binding IsSpecial}"
+                          Content="{Tr 'Triggers_Checkbox_Content'}"
+                          Margin="0,5"
+                          Cursor="Hand"/>
+                <TextBlock Style="{StaticResource DataTriggerTextStyle}" Margin="0,5"/>
             </StackPanel>
         </GroupBox>
 
-        <GroupBox Header="3. EventTrigger">
+        <GroupBox Header="{Tr 'Triggers_Group3_Header'}">
             <StackPanel Margin="5">
-                <TextBlock Text="Запускает действия (обычно анимацию) при возникновении события."/>
-                <Button Content="Кнопка с анимацией Opacity" Height="30" Margin="0,5" Cursor="Hand">
+                <TextBlock Text="{Tr 'Triggers_Group3_Description'}"/>
+                <Button Content="{Tr 'Triggers_Button_OpacityContent'}"
+                        Height="30"
+                        Margin="0,5"
+                        Cursor="Hand">
                     <Button.Triggers>
                         <EventTrigger RoutedEvent="MouseEnter">
                             <BeginStoryboard>

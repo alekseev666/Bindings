@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\Bindings.csproj": {}
+    "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj": {}
   },
   "projects": {
-    "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\Bindings.csproj": {
+    "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\Bindings.csproj",
+        "projectUniqueName": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
         "projectName": "Bindings",
-        "projectPath": "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\Bindings.csproj",
+        "projectPath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
         "packagesPath": "C:\\Users\\l1roi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\l1roi\\source\\repos\\bindings\\Bindings\\obj\\",
+        "outputPath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\l1roi\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -46,6 +46,14 @@
         "net10.0-windows7.0": {
           "targetAlias": "net10.0-windows",
           "dependencies": {
+            "CodingSeb.Localization.JsonFileLoader": {
+              "target": "Package",
+              "version": "[1.4.0, )"
+            },
+            "CodingSeb.Localization.WPF": {
+              "target": "Package",
+              "version": "[1.4.1, )"
+            },
             "CommunityToolkit.Mvvm": {
               "target": "Package",
               "version": "[8.4.0, )"

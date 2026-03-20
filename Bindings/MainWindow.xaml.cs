@@ -1,13 +1,8 @@
-﻿using System.Text;
+using System;
 using System.Windows;
 using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
-using System.Windows.Media.Imaging;
-using System.Windows.Navigation;
-using System.Windows.Shapes;
+using Bindings.Localization;
+using CodingSeb.Localization;
 
 namespace Bindings
 {
@@ -19,6 +14,23 @@ namespace Bindings
         public MainWindow()
         {
             InitializeComponent();
+            SetInitialLanguageSelection();
+        }
+
+        private void OnLanguageChanged(object sender, SelectionChangedEventArgs e)
+        {
+            if (LanguageCombo.SelectedItem is ComboBoxItem item && item.Tag is string cultureName)
+            {
+                Loc.Instance.CurrentLanguage = cultureName;
+                LocalizationState.Instance.CurrentLanguage = cultureName;
+            }
+        }
+
+        private void SetInitialLanguageSelection()
+        {
+            LanguageCombo.SelectedIndex = 0;
+            Loc.Instance.CurrentLanguage = "ru";
+            LocalizationState.Instance.CurrentLanguage = "ru";
         }
     }
 }
