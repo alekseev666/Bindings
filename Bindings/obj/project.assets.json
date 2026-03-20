@@ -75,11 +75,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "c:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
+      "projectUniqueName": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
       "projectName": "Bindings",
-      "projectPath": "c:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
+      "projectPath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\Bindings.csproj",
       "packagesPath": "C:\\Users\\l1roi\\.nuget\\packages\\",
-      "outputPath": "c:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\obj\\",
+      "outputPath": "C:\\Users\\l1roi\\source\\repos\\Bindings\\Bindings\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\l1roi\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -1,0 +1,71 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+    <sys:String x:Key="Window_Title">WPF Bindings</sys:String>
+    <sys:String x:Key="Language_Label">Language:</sys:String>
+    <sys:String x:Key="Language_Russian">Russian</sys:String>
+    <sys:String x:Key="Language_English">English</sys:String>
+
+    <sys:String x:Key="Tab_DefaultBinding">Default Binding</sys:String>
+    <sys:String x:Key="Tab_TwoWayBinding">Two-way Binding</sys:String>
+    <sys:String x:Key="Tab_OneTimeBinding">One-time Binding</sys:String>
+    <sys:String x:Key="Tab_OneWayBinding">One-way Binding</sys:String>
+    <sys:String x:Key="Tab_Triggers">Triggers</sys:String>
+
+    <sys:String x:Key="DefaultBinding_Title">Default Binding</sys:String>
+    <sys:String x:Key="DefaultBinding_Group_ViewModel">Binding to ViewModel</sys:String>
+    <sys:String x:Key="DefaultBinding_Label_InputText">Enter text (TextBox):</sys:String>
+    <sys:String x:Key="DefaultBinding_Group_Element">Binding to Element</sys:String>
+    <sys:String x:Key="DefaultBinding_Label_Source">Source (TextBox):</sys:String>
+    <sys:String x:Key="DefaultBinding_Label_Target">Target (TextBlock):</sys:String>
+    <sys:String x:Key="DefaultBinding_DefaultText">Picture</sys:String>
+    <sys:String x:Key="DefaultBinding_ElementSourceValue">Picture</sys:String>
+
+    <sys:String x:Key="TwoWay_Title">Two-way Binding</sys:String>
+    <sys:String x:Key="TwoWay_Group_ViewModel">Binding to ViewModel</sys:String>
+    <sys:String x:Key="TwoWay_Label_EditAnyTextBox">Edit any TextBox:</sys:String>
+    <sys:String x:Key="TwoWay_Group_Element">Binding to Element</sys:String>
+    <sys:String x:Key="TwoWay_Label_TextBox1">1. TextBox:</sys:String>
+    <sys:String x:Key="TwoWay_Label_TextBox2">2. TextBox:</sys:String>
+    <sys:String x:Key="TwoWay_ElementSourceValue">Moscow</sys:String>
+    <sys:String x:Key="TwoWay_DefaultText">Change me!</sys:String>
+
+    <sys:String x:Key="OneTime_Title">One-time Binding</sys:String>
+    <sys:String x:Key="OneTime_Group_ViewModel">Binding to ViewModel</sys:String>
+    <sys:String x:Key="OneTime_Label_ValueOnLoad">Value on load:</sys:String>
+    <sys:String x:Key="OneTime_Button_UpdateViewModel">Try to update ViewModel</sys:String>
+    <sys:String x:Key="OneTime_Label_TryChangeViaTextBox">Try to change via TextBox:</sys:String>
+    <sys:String x:Key="OneTime_Group_Element">Binding to Element</sys:String>
+    <sys:String x:Key="OneTime_Label_Source">Source (TextBox):</sys:String>
+    <sys:String x:Key="OneTime_Label_Target">Target (TextBlock):</sys:String>
+    <sys:String x:Key="OneTime_ElementSourceValue">This is the main text that should change</sys:String>
+    <sys:String x:Key="OneTime_DefaultText">One-time value</sys:String>
+    <sys:String x:Key="OneTime_UpdatedText">Updated</sys:String>
+    <sys:String x:Key="OneTime_UpdateMessage">ViewModel updated.</sys:String>
+    <sys:String x:Key="OneTime_UpdateMessageTitle">Update</sys:String>
+
+    <sys:String x:Key="OneWay_Title">One-way Binding</sys:String>
+    <sys:String x:Key="OneWay_Group_ViewModel">Binding to ViewModel</sys:String>
+    <sys:String x:Key="OneWay_Label_TextBox_TwoWay">TextBox (TwoWay):</sys:String>
+    <sys:String x:Key="OneWay_Label_TextBox_OneWay">TextBox (OneWay):</sys:String>
+    <sys:String x:Key="OneWay_Group_Element">Binding to Element</sys:String>
+    <sys:String x:Key="OneWay_Label_Element_TextBox">TextBox:</sys:String>
+    <sys:String x:Key="OneWay_Label_Element_TextBoxOneWay">TextBox (OneWay):</sys:String>
+    <sys:String x:Key="OneWay_ElementSourceValue">Source text</sys:String>
+    <sys:String x:Key="OneWay_DefaultText">Only from ViewModel to View</sys:String>
+    <sys:String x:Key="OneWay_UpdatedTextFormat">Updated {0:HH:mm:ss}</sys:String>
+
+    <sys:String x:Key="Triggers_Title">Triggers</sys:String>
+    <sys:String x:Key="Triggers_Group1_Header">1. Trigger (Property Trigger)</sys:String>
+    <sys:String x:Key="Triggers_Group1_Description">Changes properties based on element properties (e.g., IsMouseOver).</sys:String>
+    <sys:String x:Key="Triggers_Button_Default">Hover over me</sys:String>
+    <sys:String x:Key="Triggers_Button_Hover">Mouse is over! (Property Trigger)</sys:String>
+    <sys:String x:Key="Triggers_Group2_Header">2. DataTrigger</sys:String>
+    <sys:String x:Key="Triggers_Group2_Description">Changes properties based on data (Binding).</sys:String>
+    <sys:String x:Key="Triggers_Checkbox_Content">Enable special mode</sys:String>
+    <sys:String x:Key="Triggers_Text_Normal">Normal text</sys:String>
+    <sys:String x:Key="Triggers_DataTrigger_SpecialText">SPECIAL MODE ON (Data Trigger)</sys:String>
+    <sys:String x:Key="Triggers_Group3_Header">3. EventTrigger</sys:String>
+    <sys:String x:Key="Triggers_Group3_Description">Starts actions (usually animation) when an event occurs.</sys:String>
+    <sys:String x:Key="Triggers_Button_OpacityContent">Button with Opacity animation</sys:String>
+</ResourceDictionary>
